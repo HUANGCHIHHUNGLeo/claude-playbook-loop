@@ -1,0 +1,35 @@
+{
+  "date": "2026-04-08",
+  "posts": [
+    {
+      "id": "p1",
+      "hook_type": "number+counter-intuitive",
+      "first_card_decidable": true,
+      "cta": "save this for next time you're stuck",
+      "format": "personal_story",
+      "saves": 412,
+      "shares": 88,
+      "follower_growth": 31
+    },
+    {
+      "id": "p2",
+      "hook_type": "famous_quote",
+      "first_card_decidable": true,
+      "cta": "follow for more",
+      "format": "tutorial",
+      "saves": 96,
+      "shares": 12,
+      "follower_growth": 4
+    },
+    {
+      "id": "p3",
+      "hook_type": "vague_promise",
+      "first_card_decidable": false,
+      "cta": "comment your thoughts",
+      "format": "personal_story",
+      "saves": 28,
+      "shares": 3,
+      "follower_growth": 0
+    }
+  ]
+}
